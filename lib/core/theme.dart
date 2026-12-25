@@ -17,6 +17,7 @@ ThemeData buildTheme() {
   final ThemeData base = ThemeData.dark(useMaterial3: true);
   return base.copyWith(
     scaffoldBackgroundColor: AppColors.bg,
+    // ملاحظة: fontFamily مش موجود في copyWith — بيتحدد في textTheme تحت.
     colorScheme: base.colorScheme.copyWith(
       primary: AppColors.accent,
       secondary: AppColors.accent2,
@@ -25,7 +26,6 @@ ThemeData buildTheme() {
       onPrimary: const Color(0xFF04231F),
       onSurface: AppColors.textPrimary,
     ),
-    fontFamily: 'Cairo',
     textTheme: base.textTheme.apply(
       fontFamily: 'Cairo',
       bodyColor: AppColors.textPrimary,
