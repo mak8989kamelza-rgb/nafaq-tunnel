@@ -1,5 +1,5 @@
 name: nafaq
-description: نفق — عميل ترنل (VPN) عربي. النسخة الأولى: واجهة عربية + إدارة إعدادات + هيكل VpnService جاهز للبروتوكول.
+description: 'نفق — عميل ترنل عربي (نسخة تجريبية 0.1) بواجهة عربية وإدارة إعدادات وهيكل VpnService.'
 publish_to: 'none'
 version: 0.1.0+1
 
